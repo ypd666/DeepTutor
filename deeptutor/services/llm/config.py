@@ -201,6 +201,17 @@ def get_llm_config() -> LLMConfig:
     if scoped is not None:
         return scoped
 
+    # The process-wide cache belongs to the admin/default deployment config.
+    # A regular user's credential is request-scoped and must never enter or be
+    # served from that cache.
+    try:
+        from deeptutor.multi_user.context import get_current_user
+
+        if not get_current_user().is_admin:
+            return _get_llm_config_from_resolver()
+    except ImportError:
+        pass
+
     if _LLM_CONFIG_CACHE is not None:
         return _LLM_CONFIG_CACHE
 

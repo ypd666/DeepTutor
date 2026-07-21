@@ -662,7 +662,7 @@ def resolve_llm_runtime_config(
         api_key = "sk-no-key-required"
     extra_headers = active_extra_headers or ((mapped.extra_headers or {}) if mapped else {})
 
-    return ResolvedLLMConfig(
+    resolved = ResolvedLLMConfig(
         model=resolved_model,
         provider_name=spec.name,
         provider_mode=spec.mode,
@@ -676,6 +676,9 @@ def resolve_llm_runtime_config(
         reasoning_effort=reasoning_effort,
         context_window=context_window,
     )
+    from .surplus_token_credentials import apply_user_surplus_token_credential
+
+    return apply_user_surplus_token_credential(resolved)
 
 
 def _canonical_embedding_provider_name(name: str | None) -> str | None:

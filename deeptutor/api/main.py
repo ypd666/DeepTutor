@@ -329,6 +329,7 @@ from deeptutor.api.routers import (
     settings,
     skills,
     subagents,
+    surplus_token,
     system,
     unified_ws,
     voice,
@@ -400,6 +401,12 @@ app.include_router(
 )
 app.include_router(
     settings.router, prefix="/api/v1/settings", tags=["settings"], dependencies=_auth
+)
+app.include_router(
+    surplus_token.router,
+    prefix="/api/v1/settings/surplus-token",
+    tags=["surplus-token"],
+    dependencies=_auth,
 )
 app.include_router(
     mcp_settings.router,

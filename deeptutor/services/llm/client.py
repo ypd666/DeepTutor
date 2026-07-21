@@ -228,6 +228,13 @@ def get_llm_client(config: LLMConfig | None = None) -> LLMClient:
         LLMClient instance
     """
     global _client
+    try:
+        from deeptutor.multi_user.context import get_current_user
+
+        if not get_current_user().is_admin:
+            return LLMClient(config or get_llm_config())
+    except ImportError:
+        pass
     if _client is None:
         _client = LLMClient(config)
     return _client

@@ -2683,5 +2683,19 @@
   "Connected to LightRAG server": "Connected to LightRAG server",
   "Core {{version}}": "Core {{version}}",
   "API key accepted": "API key accepted",
-  "Open access": "Open access"
+  "Open access": "Open access",
+  "Connect your SurplusToken API key for model requests.": "Connect your SurplusToken API key for model requests.",
+  "SurplusToken connected": "SurplusToken connected",
+  "Connect SurplusToken": "Connect SurplusToken",
+  "API key {{hint}}": "API key {{hint}}",
+  "A SurplusToken API key is required for model requests.": "A SurplusToken API key is required for model requests.",
+  "Replace API Key": "Replace API Key",
+  "Hide API Key": "Hide API Key",
+  "Show API Key": "Show API Key",
+  "Disconnect": "Disconnect",
+  "Replace Key": "Replace Key",
+  "Connect": "Connect",
+  "Connected. {{count}} models available.": "Connected. {{count}} models available.",
+  "SurplusToken API key connected.": "SurplusToken API key connected.",
+  "SurplusToken API key disconnected.": "SurplusToken API key disconnected."
 }

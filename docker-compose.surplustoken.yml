@@ -1,0 +1,26 @@
+name: deeptutor-surplustoken
+
+services:
+  deeptutor:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: production
+    container_name: deeptutor-surplustoken
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${DEEPTUTOR_HOST_PORT:-13782}:3782"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - TZ=${TZ:-Europe/Berlin}
+      - DEEPTUTOR_SURPLUS_TOKEN_BASE_URL=${DEEPTUTOR_SURPLUS_TOKEN_BASE_URL:-https://surplustoken.com/v1}
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:3782"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+    mem_limit: 4g
+    cpus: 4.0
+

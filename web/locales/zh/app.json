@@ -2683,5 +2683,19 @@
   "Connected to LightRAG server": "已连接到 LightRAG 服务器",
   "Core {{version}}": "内核 {{version}}",
   "API key accepted": "API 密钥已通过",
-  "Open access": "开放访问"
+  "Open access": "开放访问",
+  "Connect your SurplusToken API key for model requests.": "绑定你的 SurplusToken API 密钥以调用模型。",
+  "SurplusToken connected": "SurplusToken 已连接",
+  "Connect SurplusToken": "连接 SurplusToken",
+  "API key {{hint}}": "API 密钥 {{hint}}",
+  "A SurplusToken API key is required for model requests.": "调用模型需要 SurplusToken API 密钥。",
+  "Replace API Key": "更换 API 密钥",
+  "Hide API Key": "隐藏 API 密钥",
+  "Show API Key": "显示 API 密钥",
+  "Disconnect": "断开连接",
+  "Replace Key": "更换密钥",
+  "Connect": "连接",
+  "Connected. {{count}} models available.": "连接成功，可用模型 {{count}} 个。",
+  "SurplusToken API key connected.": "SurplusToken API 密钥已连接。",
+  "SurplusToken API key disconnected.": "SurplusToken API 密钥已断开。"
 }

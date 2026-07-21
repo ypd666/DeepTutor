@@ -4,6 +4,10 @@
 
 # DeepTutor: Lifelong Personalized Tutoring
 
+> SurplusToken deployment: this branch includes per-user encrypted API-key
+> binding and a fixed OpenAI-compatible endpoint. See
+> [SURPLUSTOKEN.md](SURPLUSTOKEN.md).
+
 <p align="center">
   <a href="https://deeptutor.info" target="_blank"><img alt="Docs — deeptutor.info" src="https://img.shields.io/badge/Docs-deeptutor.info%20%E2%86%97-0A0A0A?style=for-the-badge&labelColor=F5F5F4" height="36"></a>
 </p>
